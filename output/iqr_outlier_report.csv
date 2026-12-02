@@ -1,0 +1,5 @@
+Column,IQR_Outliers,Lower_Bound,Upper_Bound
+Age,0,-8.0,96.0
+Purchase Amount (USD),0,-24.0,144.0
+Review Rating,0,1.1499999999999997,6.3500000000000005
+Previous Purchases,0,-24.5,75.5
